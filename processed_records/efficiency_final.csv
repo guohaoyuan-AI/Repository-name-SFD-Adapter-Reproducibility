@@ -1,0 +1,8 @@
+method,source_group,total_params_m,trainable_params_m,gflops,throughput_images_s,batch_size,device,source_file,comparability_note
+Baseline,old_main_results,86.666792,0.099136,33.734197248,396.948619511,,,old_main_results/table3_efficiency.csv,Batch size/device not included in this CSV; compare cautiously with aligned supplementary throughput.
+VPT,old_main_results,86.652236,0.08458,35.394312192,382.493722317,,,old_main_results/table3_efficiency.csv,Batch size/device not included in this CSV; compare cautiously with aligned supplementary throughput.
+LoRA,old_main_results,86.65762,0.089964,33.700460544,396.041290497,,,old_main_results/table3_efficiency.csv,Batch size/device not included in this CSV; compare cautiously with aligned supplementary throughput.
+DoRA,old_main_results,86.657612,0.089956,33.695619072,396.404805682,,,old_main_results/table3_efficiency.csv,Batch size/device not included in this CSV; compare cautiously with aligned supplementary throughput.
+SFD-Adapter,old_main_results,86.683432,0.115776,33.739421824,394.495162121,,,old_main_results/table3_efficiency.csv,Batch size/device not included in this CSV; compare cautiously with aligned supplementary throughput.
+AdaptFormer,aligned_supplement,87.8342,1.266544,34.190659584,326.915777441,128,cuda,tables/efficiency_aligned.csv,Batch size=128 and device=cuda are recorded for this supplementary run.
+SSF,aligned_supplement,86.664524,0.096868,33.725878272,332.681676532,128,cuda,tables/efficiency_aligned.csv,Batch size=128 and device=cuda are recorded for this supplementary run.

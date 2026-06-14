@@ -1,0 +1,5 @@
+method: SFD-Adapter
+sweep: lambda_freq
+alpha: 0.5
+lambda_values: [0, 0.1, 0.5, 1, 2]
+records: processed_records/lambda_sensitivity_final.csv

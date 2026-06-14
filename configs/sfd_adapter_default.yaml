@@ -1,0 +1,14 @@
+# Default SFD-Adapter configuration used for the stability-oriented setting
+method: SFD-Adapter
+backbone: vit_base_patch16_224
+dataset_train: ImageNet-100
+dataset_eval:
+  - ImageNet-100-C
+alpha: 0.5
+lambda_freq: 0.5
+frequency_loss: full_spectrum_log_amplitude_mse
+spectral_mask: false
+fft_at_inference: false
+notes: >
+  Alpha=0.5 is used as a balanced default rather than a strict optimum.
+  Lambda=0.5 is used as a stability-oriented default based on the sensitivity analysis.

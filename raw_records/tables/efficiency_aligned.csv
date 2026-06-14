@@ -1,0 +1,3 @@
+method,total_params_m,trainable_params_m,throughput_images_s,gflops_thop_rough,batch_size,device
+AdaptFormer,87.8342,1.266544,326.9157774408145,34.190659584,128,cuda
+SSF,86.664524,0.096868,332.6816765316531,33.725878272,128,cuda

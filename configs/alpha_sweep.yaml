@@ -1,0 +1,5 @@
+method: SFD-Adapter
+sweep: alpha
+alpha_values: [0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875]
+lambda_freq: 0.5
+records: processed_records/alpha_sensitivity_final.csv

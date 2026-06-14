@@ -1,0 +1,8 @@
+method,alpha,lambda_freq,epoch,clean_acc,noisy_acc,lfer,spec_dist,feature_sim,total_params_m,trainable_params_m,lfer_low_ratio,num_heads,source_file,interpretation_note
+SFD,0.125,0.5,4,95.6034414713,94.6957139474,0.986309299565,0.579846736759,0.991422596002,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,highest FeatureSim
+SFD,0.25,0.5,8,95.2008840477,94.6878206646,0.957148609137,0.468681008226,0.986063922897,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,lowest SpecDist
+SFD,0.375,0.5,4,95.6192280369,94.8062199069,0.986482492601,0.593155670648,0.984954111504,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,
+SFD,0.5,0.5,3,95.5481884916,94.8693661694,0.978817073384,0.545938688095,0.989131329036,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,balanced default candidate; not strict optimum
+SFD,0.625,0.5,4,95.4771489462,94.7272870787,0.940959027319,0.492727795033,0.97870903846,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,
+SFD,0.75,0.5,3,95.7297339964,94.672034099,0.997845401668,0.66873844284,0.984799293557,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,highest clean acc; highest LFER
+SFD,0.875,0.5,6,95.6113347541,94.8930460178,0.982669857415,0.595343576537,0.969266540474,86.760332,0.192676,0.25,8,tables/summary_sensitivity_alpha_aligned.csv,highest noisy acc

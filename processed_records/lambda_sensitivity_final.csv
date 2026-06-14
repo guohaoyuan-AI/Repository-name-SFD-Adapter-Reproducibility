@@ -1,0 +1,6 @@
+method,lambda_freq,alpha,epoch,clean_acc,noisy_acc,lfer,spec_dist,feature_sim,total_params_m,trainable_params_m,lfer_low_ratio,num_heads,source_file,interpretation_note
+SFD,0,0.5,4,95.2403504618,94.5141684427,0.871567998872,0.682567590415,0.871492846446,86.760332,0.192676,0.25,8,tables/summary_sensitivity_lambda_aligned.csv,no frequency consistency; stability diagnostics drop strongly
+SFD,0.1,0.5,3,95.3350698556,94.4431288973,0.972962679887,0.52540376662,0.990575351498,86.760332,0.192676,0.25,8,tables/summary_sensitivity_lambda_aligned.csv,
+SFD,0.5,0.5,4,95.5639750572,94.9404057147,0.97658788315,0.456381882983,0.994831849228,86.760332,0.192676,0.25,8,tables/summary_sensitivity_lambda_aligned.csv,recommended stability-oriented default; lowest SpecDist and highest FeatureSim; lowest SpecDist; highest FeatureSim
+SFD,1,0.5,3,95.8007735417,94.9640855632,0.975883323135,0.51260159112,0.989852842056,86.760332,0.192676,0.25,8,tables/summary_sensitivity_lambda_aligned.csv,
+SFD,2,0.5,9,95.832346673,95.0666982398,0.984463718202,0.533750363071,0.989287494409,86.760332,0.192676,0.25,8,tables/summary_sensitivity_lambda_aligned.csv,highest noisy acc; highest clean acc; highest LFER

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or processed records, please cite the associated paper."
+title: "SFD-Adapter: Symmetric Spatial-Frequency Decoupling for Robust Parameter-Efficient Fine-Tuning of Vision Transformers"
+authors:
+  - family-names: Hui
+    given-names: Baofeng
+  - family-names: Guo
+    given-names: Haoyuan
+  - family-names: Ma
+    given-names: Haohan
+  - family-names: Jia
+    given-names: Guoqing
+date-released: 2026-06-14
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/SFD-Adapter-Reproducibility"
